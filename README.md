@@ -5,6 +5,7 @@ This project implements a **Micromouse floodfill maze-solving algorithm** in **C
 It supports **search runs**, **Backtracking**, and **shortest path discovery**, making it ideal for robotics competitions and micromouse algorithm research.
 
 This code was originally developed for an actual [micromouse](https://github.com/NadeeshaNJ/MicroMouse), so some parts may be redundant for the simulation.
+
 ## Info
 This repository contains multiple versions of the main control loop for different micromouse run strategies:  
 - `Floodfill_SearchRun.cpp` - performs a single Search Run from Start to Goal(center of the maze)<br/>
