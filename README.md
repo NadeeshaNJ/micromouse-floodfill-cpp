@@ -19,7 +19,7 @@ This repository contains multiple versions of the main control loop for differen
 
 You can find all the instructions for the simulator in C++ from [here](https://github.com/mackorone/mms-cpp)   
 
-Windows:
+# Windows:
 
 1. Clone this repository
 2. Download the [Micromouse simulator](https://github.com/mackorone/mms#download)
